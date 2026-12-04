@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>周富恩 · 的个人主页</title>
+<style>
+  :root {
+    --bg: #fbfaf8;
+    --fg: #1a1a1a;
+    --muted: #6b6b6b;
+    --line: #e5e2dc;
+    --accent: #8b2b2b;
+    --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161514;
+      --fg: #ece9e4;
+      --muted: #9a9690;
+      --line: #2e2b28;
+      --accent: #d98b6a;
+      --card: #1e1c1a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+    line-height: 1.75;
+    font-size: 16px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 72px 24px 96px; }
+  header { margin-bottom: 56px; }
+  h1 {
+    font-size: 34px; line-height: 1.3; margin: 0 0 12px;
+    font-weight: 600; letter-spacing: -0.5px;
+  }
+  .sub { color: var(--muted); font-size: 15px; margin: 0; }
+  .rule { height: 1px; background: var(--line); margin: 40px 0; border: 0; }
+  section { margin-bottom: 44px; }
+  h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px;
+    color: var(--muted); font-weight: 600; margin: 0 0 18px;
+  }
+  p { margin: 0 0 14px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color .15s; }
+  a:hover { border-bottom-color: var(--accent); }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 10px; }
+  .cards { display: grid; gap: 12px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 18px 20px; transition: border-color .15s, transform .15s;
+  }
+  .card:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .card b { display: block; font-weight: 600; margin-bottom: 4px; }
+  .card span { color: var(--muted); font-size: 14px; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); }
+  @media (max-width: 560px) {
+    .wrap { padding: 48px 20px 64px; }
+    h1 { font-size: 27px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>周富恩</h1>
+    <p class="sub">湖北 · 电子商务专业 · 一点点在学信息技术</p>
+  </header>
+
+  <section>
+    <h2>关于</h2>
+    <p>在这所学校读电子商务，三年制。专业是调剂来的，学着学着发现里面有些东西确实有意思——比如数据怎么变成决策，一个店铺的流量从哪里来、又为什么走掉。</p>
+    <p>也在补英语和数学。基础不好，就从最基础的开始，慢慢往上垒。</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>在做的事</h2>
+    <div class="cards">
+      <a class="card" href="https://github.com/zhoufuen/course-work">
+        <b>课程作业</b>
+        <span>每门课每次作业的记录，带说明和过程</span>
+      </a>
+      <a class="card" href="https://github.com/zhoufuen/ecommerce-project">
+        <b>电商项目</b>
+        <span>电商相关的脚本、数据分析和运营方案</span>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>讲过的东西</h2>
+    <p>在学校大思政展厅做过讲解员，讲过一条主线：站起来、富起来、强起来，五个单元串成一条线。</p>
+    <p>后来自己写讲稿，学会了怎么把一段历史讲得让人愿意听——不是背书，是找到那条线。</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>最近在学</h2>
+    <ul>
+      <li>英语：从音标和基础语法重新过一遍，目标是能读懂技术文档</li>
+      <li>数学：补函数和统计，为数据分析打底</li>
+      <li>工具：Git 管版本，VS Code 写东西，Python 处理表格</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>联系</h2>
+    <p>GitHub：<a href="https://github.com/zhoufuen">@zhoufuen</a></p>
+  </section>
+
+  <footer>
+    这个页面用 GitHub Pages 托管 · 2026
+  </footer>
+
+</div>
+</body>
+</html>
