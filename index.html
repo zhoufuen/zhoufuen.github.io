@@ -56,7 +56,7 @@
     background: var(--card); border: 1px solid var(--line); border-radius: 10px;
     padding: 18px 20px; transition: border-color .15s, transform .15s;
   }
-  .card:hover { border-color: var(--accent); transform: translateY(-1px); }
+  a.card:hover { border-color: var(--accent); transform: translateY(-1px); }
   .card b { display: block; font-weight: 600; margin-bottom: 4px; }
   .card span { color: var(--muted); font-size: 14px; }
   footer { color: var(--muted); font-size: 13px; margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); }
@@ -85,14 +85,14 @@
   <section>
     <h2>在做的事</h2>
     <div class="cards">
-      <a class="card" href="https://github.com/zhoufuen/course-work">
+      <div class="card">
         <b>课程作业</b>
-        <span>每门课每次作业的记录，带说明和过程</span>
-      </a>
-      <a class="card" href="https://github.com/zhoufuen/ecommerce-project">
+        <span>每门课每次作业的记录，带说明和过程 · 私有仓库</span>
+      </div>
+      <div class="card">
         <b>电商项目</b>
-        <span>电商相关的脚本、数据分析和运营方案</span>
-      </a>
+        <span>电商相关的脚本、数据分析和运营方案 · 私有仓库</span>
+      </div>
     </div>
   </section>
 
